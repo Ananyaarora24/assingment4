@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Hotel> <!--wrong root tag-->
+  <Hotel Rating="4.2">
+    <Name>Westin Tempe</Name><!--duplicate names-->
+    <Name>Duplicate Name</Name> <!--missing NearestAirport-->
+    <Address> 
+      <Number>11</Number>
+      <Street>E 7th St</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  <Hotel>
+    <Name>MOXY Phoenix Tempe</Name>
+     <!--no phone number-->
+      <Number>1333</Number>
+      <Street>S Rural Rd</Street>
+      <City>Tempe</City>
+      <State>AZ</State>
+      <Zip>85281</Zip>
+    </Address>
+  </Hotel>
+
+  
+  <UnknownThing>should not be here</UnknownThing><!--extra random tag-->
+</Hotel>
